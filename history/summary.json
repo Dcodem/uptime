@@ -10,31 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 364,
-    "timeDay": 364,
-    "timeWeek": 364,
-    "timeMonth": 364,
-    "timeYear": 364,
+    "time": 429,
+    "timeDay": 429,
+    "timeWeek": 429,
+    "timeMonth": 429,
+    "timeYear": 429,
     "dailyMinutesDown": {}
-  },
-  {
-    "name": "Alert test",
-    "url": "https://geo.dcm.consulting/signin",
-    "icon": "https://icons.duckduckgo.com/ip3/geo.dcm.consulting.ico",
-    "slug": "alert-test",
-    "status": "up",
-    "uptime": "26.55%",
-    "uptimeDay": "26.55%",
-    "uptimeWeek": "26.55%",
-    "uptimeMonth": "26.55%",
-    "uptimeYear": "26.55%",
-    "time": 395,
-    "timeDay": 395,
-    "timeWeek": 395,
-    "timeMonth": 395,
-    "timeYear": 395,
-    "dailyMinutesDown": {
-      "2026-12-30": 1
-    }
   }
 ]
