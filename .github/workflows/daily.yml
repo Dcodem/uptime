@@ -1,0 +1,36 @@
+name: Daily summary
+on:
+  schedule:
+    - cron: "20 11 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: upptime
+  cancel-in-progress: false
+jobs:
+  summary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "20"
+      # Saves something every day, so GitHub doesn't switch the schedule off after 60 quiet days
+      - uses: upptime/uptime-monitor@v1.46.5
+        with:
+          command: response-time
+        env:
+          GH_PAT: ${{ github.token }}
+      - uses: upptime/uptime-monitor@v1.46.5
+        with:
+          command: graphs
+        env:
+          GH_PAT: ${{ github.token }}
+      - uses: upptime/uptime-monitor@v1.46.5
+        with:
+          command: readme
+        env:
+          GH_PAT: ${{ github.token }}
