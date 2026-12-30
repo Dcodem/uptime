@@ -5,8 +5,6 @@ repo: uptime
 sites:
   - name: AI answer tracker
     url: https://geo.dcm.consulting
-  - name: Alert test
-    url: https://geo.dcm.consulting/signin
 
 # GitHub emails these people when a site goes down
 assignees:
