@@ -16,5 +16,23 @@
     "timeMonth": 364,
     "timeYear": 364,
     "dailyMinutesDown": {}
+  },
+  {
+    "name": "Alert test",
+    "url": "https://geo.dcm.consulting/missing-page-for-alert-test",
+    "icon": "https://icons.duckduckgo.com/ip3/geo.dcm.consulting.ico",
+    "slug": "alert-test",
+    "status": "down",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 698,
+    "timeDay": 698,
+    "timeWeek": 698,
+    "timeMonth": 698,
+    "timeYear": 698,
+    "dailyMinutesDown": {}
   }
 ]
