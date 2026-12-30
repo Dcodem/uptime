@@ -19,20 +19,22 @@
   },
   {
     "name": "Alert test",
-    "url": "https://geo.dcm.consulting/missing-page-for-alert-test",
+    "url": "https://geo.dcm.consulting/signin",
     "icon": "https://icons.duckduckgo.com/ip3/geo.dcm.consulting.ico",
     "slug": "alert-test",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 698,
-    "timeDay": 698,
-    "timeWeek": 698,
-    "timeMonth": 698,
-    "timeYear": 698,
-    "dailyMinutesDown": {}
+    "status": "up",
+    "uptime": "26.55%",
+    "uptimeDay": "26.55%",
+    "uptimeWeek": "26.55%",
+    "uptimeMonth": "26.55%",
+    "uptimeYear": "26.55%",
+    "time": 395,
+    "timeDay": 395,
+    "timeWeek": 395,
+    "timeMonth": 395,
+    "timeYear": 395,
+    "dailyMinutesDown": {
+      "2026-12-30": 1
+    }
   }
 ]
